@@ -1,40 +1,12 @@
-How many students? 
-Roll number: Maths
-  CIE (0-50):   SEE (0-50):   90 O
-Physics
-  CIE (0-50):   SEE (0-50):   89 A+
-C Prog
-  CIE (0-50):   SEE (0-50):   80 A+
-Roll 1: total 259, 86.33%, SGPA 9.36, PASS
+Enter number of students: 
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: Roll 1: total 240, percentage 80.00, grade A, PASS
 
-Roll number: Maths
-  CIE (0-50):   SEE (0-50):   79 A
-Physics
-  CIE (0-50):   SEE (0-50):   70 A
-C Prog
-  CIE (0-50):   SEE (0-50):   69 B+
-Roll 2: total 218, 72.67%, SGPA 7.73, PASS
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: Roll 2: total 239, percentage 79.67, grade B, PASS
 
-Roll number: Maths
-  CIE (0-50):   SEE (0-50):   60 B+
-Physics
-  CIE (0-50):   SEE (0-50):   59 B
-C Prog
-  CIE (0-50):   SEE (0-50):   55 B
-Roll 3: total 174, 58.00%, SGPA 6.36, PASS
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: Roll 3: total 180, percentage 60.00, grade B, PASS
 
-Roll number: Maths
-  CIE (0-50):   SEE (0-50):   54 C
-Physics
-  CIE (0-50):   SEE (0-50):   50 C
-C Prog
-  CIE (0-50):   SEE (0-50):   49 P
-Roll 4: total 153, 51.00%, SGPA 4.73, PASS
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: Roll 4: total 179, percentage 59.67, grade C, PASS
 
-Roll number: Maths
-  CIE (0-50):   SEE (0-50):   40 P
-Physics
-  CIE (0-50):   SEE (0-50):   39 F (total below 40)
-C Prog
-  CIE (0-50):   SEE (0-50):   40 P
-Roll 5: total 119, 39.67%, SGPA 2.55, FAIL
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: Roll 5: total 120, percentage 40.00, grade C, PASS
+
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: Roll 6: total 239, percentage 79.67, grade F, FAIL

@@ -1,22 +1,13 @@
-How many students? 0
-  Enter a whole number from 1 to 60: abc
-  Enter a whole number from 1 to 60: 1
+Enter number of students: 2
 
-Roll number: 7
-Maths
-  CIE (0-50): abc
-  Enter a whole number from 0 to 50: 45.5
-  Enter a whole number from 0 to 50: 4294967331
-  Enter a whole number from 0 to 50: 60
-  Enter a whole number from 0 to 50: 42
-  SEE (0-50): 44
-  86 A+
-Physics
-  CIE (0-50): 35
-  SEE (0-50): 40
-  75 A
-C Prog
-  CIE (0-50): 45
-  SEE (0-50): 47
-  92 O
-Roll 7: total 253, 84.33%, SGPA 8.91, PASS
+Enter roll number: 1
+Enter physics marks: 85
+Enter maths marks: 82
+Enter C programming marks: 88
+Roll 1: total 255, percentage 85.00, grade A, PASS
+
+Enter roll number: 2
+Enter physics marks: 35
+Enter maths marks: 90
+Enter C programming marks: 95
+Roll 2: total 220, percentage 73.33, grade F, FAIL

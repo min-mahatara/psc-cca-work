@@ -1,0 +1,22 @@
+Enter number of students: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Rank  Roll  Name                       Phy  Maths    C  Total     Per  CGPA  Grade
+1     1     Limit A                     80     80   80    240   80.00  8.00      A
+2     2     Limit B                     79     80   80    239   79.67  7.97      B
+3     3     Limit C                     60     60   59    179   59.67  5.97      C
+-     4     Limit F                     39    100  100    239   79.67  7.97      F
+
+Data saved in students.txt
+
+Enter roll number to search (0 to stop): Name: Limit F
+Total: 239
+Percentage: 79.67
+CGPA: 7.97
+Grade: F
+Result: FAIL
+Reason: less than 40 in Physics
+
+Enter roll number to search (0 to stop): 

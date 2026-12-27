@@ -1,0 +1,9 @@
+
+Rank  Roll  Name                       Phy  Maths    C  Total     Per  CGPA  Grade
+1     4     Nila Rao                    92     95   98    285   95.00  9.50      A
+2     1     Kabir Sen                   85     82   88    255   85.00  8.50      A
+2     3     Tara Bose                   81     90   84    255   85.00  8.50      A
+4     6     Vivek Nair                  70     65   75    210   70.00  7.00      B
+4     5     Meher Gill                  72     68   70    210   70.00  7.00      B
+6     7     Zoya Khan                   45     52   50    147   49.00  4.90      C
+-     2     Rohan Das                   35     90   95    220   73.33  7.33      F

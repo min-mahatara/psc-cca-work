@@ -1,7 +1,5 @@
-Roll number: Maths   CIE SEE: Physics CIE SEE: C Prog  CIE SEE: 
-Roll 7
-Maths   104
-Physics  30
-C Prog   92
-Total   226 / 300
-Percent 75.33%
+Enter roll number: Enter physics marks: Enter maths marks: Enter C programming marks: 
+Roll number: 7
+Total: 225 out of 300
+Percentage: 75.00
+CGPA: 7.50

@@ -1,37 +1,29 @@
-// Student Grading and Ranking System - Stage 1 (Module 1: basics)
-// One student: read marks, add them, print total and percentage.
 #include <stdio.h>
 
-#define SUBJECTS 3
-#define MAX_MARKS 100        // CIE 50 + SEE 50
-
-int main(void)
+/* version 1: marks card of one student */
+int main()
 {
-    int roll = 0;
-    int cie1 = 0, see1 = 0, cie2 = 0, see2 = 0, cie3 = 0, see3 = 0;
+    int roll = 0, phy = 0, maths = 0, prog = 0;
     int total;
-    float percent;
+    float per, cgpa;
 
-    // Input
-    printf("Roll number: ");
+    printf("Enter roll number: ");
     scanf("%d", &roll);
-    printf("Maths   CIE SEE: ");
-    scanf("%d %d", &cie1, &see1);
-    printf("Physics CIE SEE: ");
-    scanf("%d %d", &cie2, &see2);
-    printf("C Prog  CIE SEE: ");
-    scanf("%d %d", &cie3, &see3);
+    printf("Enter physics marks: ");
+    scanf("%d", &phy);
+    printf("Enter maths marks: ");
+    scanf("%d", &maths);
+    printf("Enter C programming marks: ");
+    scanf("%d", &prog);
 
-    // Process
-    total = cie1 + see1 + cie2 + see2 + cie3 + see3;
-    percent = total * 100.0f / (SUBJECTS * MAX_MARKS);
+    total = phy + maths + prog;
+    per = total / 3.0;
+    cgpa = per / 10;
 
-    // Output
-    printf("\nRoll %d\n", roll);
-    printf("Maths   %3d\n", cie1 + see1);
-    printf("Physics %3d\n", cie2 + see2);
-    printf("C Prog  %3d\n", cie3 + see3);
-    printf("Total   %3d / %d\n", total, SUBJECTS * MAX_MARKS);
-    printf("Percent %.2f%%\n", percent);
+    printf("\nRoll number: %d\n", roll);
+    printf("Total: %d out of 300\n", total);
+    printf("Percentage: %.2f\n", per);
+    printf("CGPA: %.2f\n", cgpa);
+
     return 0;
 }

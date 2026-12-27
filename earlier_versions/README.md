@@ -1,6 +1,6 @@
 # Student Grading and Ranking System in C
 
-> This is the earlier, longer program in five files. The current program is
+> This is the first, longer program in five files. The current program is
 > [`student_grading.c`](../student_grading.c) in the main folder.
 
 A console program for the Programming in C continuous assessment (CCA).

@@ -1,58 +1,88 @@
-STUDENT GRADING AND RANKING SYSTEM
+Enter number of students: 7
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 5
-8 student(s) loaded from students.txt
+Enter roll number: 4
+Enter name (example: Min Mahatara): Nila Rao
+Enter physics marks: 92
+Enter maths marks: 95
+Enter C programming marks: 98
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 1
-Roll number: 9
-Name: Asha Menon
-Maths CIE (0-50): 44
-Maths SEE (0-50): 45
-Physics CIE (0-50): 41
-Physics SEE (0-50): 39
-C Prog CIE (0-50): 48
-C Prog SEE (0-50): 47
-Student added.
+Enter roll number: 1
+Enter name (example: Min Mahatara): Kabir Sen
+Enter physics marks: 85
+Enter maths marks: 82
+Enter C programming marks: 88
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 3
+Enter roll number: 6
+Enter name (example: Min Mahatara): Vivek Nair
+Enter physics marks: 70
+Enter maths marks: 65
+Enter C programming marks: 75
 
-Rank Roll  Name                      SGPA  Total  Reason
-  1  2     Nila Rao                 10.00   280   top of the class
-  2  9     Asha Menon                9.27   264   lower SGPA than roll 2
-  3  3     Tara Bose                 8.64   252   lower SGPA than roll 9
-  4  1     Kabir Sen                 8.64   245   same SGPA as roll 3, total lower by 7
-  5  4     Meher Gill                7.36   198   lower SGPA than roll 1
-  5  6     Vivek Nair                7.36   198   equal to roll 4, rank shared
-  -  5     Rohan Das                 6.00   231   not ranked: Maths SEE below 18
-  -  8     Omar Joshi                4.45   173   not ranked: Physics CIE below 20
-  -  7     Zoya Khan                 3.73   151   not ranked: Physics total below 40
+Enter roll number: 3
+Enter name (example: Min Mahatara): Tara Bose
+Enter physics marks: 81
+Enter maths marks: 90
+Enter C programming marks: 84
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 4
-9 student(s) saved in students.txt
+Enter roll number: 5
+Enter name (example: Min Mahatara): Meher Gill
+Enter physics marks: 72
+Enter maths marks: 68
+Enter C programming marks: 70
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 5
-9 student(s) loaded from students.txt
+Enter roll number: 2
+Enter name (example: Min Mahatara): Rohan Das
+Enter physics marks: 35
+Enter maths marks: 90
+Enter C programming marks: 95
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 2
+Enter roll number: 7
+Enter name (example: Min Mahatara): Zoya Khan
+Enter physics marks: 45
+Enter maths marks: 52
+Enter C programming marks: 50
 
-Roll  Name                     Maths    Physics  C Prog   Total  Percent  SGPA  Result
-2     Nila Rao                  93 O     90 O     97 O      280   93.33%  10.00  PASS
-9     Asha Menon                89 A+    80 A+    95 O      264   88.00%   9.27  PASS
-3     Tara Bose                 85 A+    79 A     88 A+     252   84.00%   8.64  PASS
-1     Kabir Sen                 82 A+    78 A     85 A+     245   81.67%   8.64  PASS
-4     Meher Gill                65 B+    71 A     62 B+     198   66.00%   7.36  PASS
-6     Vivek Nair                65 B+    71 A     62 B+     198   66.00%   7.36  PASS
-5     Rohan Das                 60 F     81 A+    90 O      231   77.00%   6.00  FAIL
-8     Omar Joshi                60 B+    45 F     68 B+     173   57.67%   4.45  FAIL
-7     Zoya Khan                 52 C     38 F     61 B+     151   50.33%   3.73  FAIL
-9 student(s)
+Rank  Roll  Name                       Phy  Maths    C  Total     Per  CGPA  Grade
+1     4     Nila Rao                    92     95   98    285   95.00  9.50      A
+2     1     Kabir Sen                   85     82   88    255   85.00  8.50      A
+2     3     Tara Bose                   81     90   84    255   85.00  8.50      A
+4     6     Vivek Nair                  70     65   75    210   70.00  7.00      B
+4     5     Meher Gill                  72     68   70    210   70.00  7.00      B
+6     7     Zoya Khan                   45     52   50    147   49.00  4.90      C
+-     2     Rohan Das                   35     90   95    220   73.33  7.33      F
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 0
-Thank you.
+Data saved in students.txt
+
+Enter roll number to search (0 to stop): 1
+Name: Kabir Sen
+Total: 255
+Percentage: 85.00
+CGPA: 8.50
+Grade: A
+Result: PASS
+Rank: 2
+Reason: 30 marks behind Nila Rao
+
+Enter roll number to search (0 to stop): 5
+Name: Meher Gill
+Total: 210
+Percentage: 70.00
+CGPA: 7.00
+Grade: B
+Result: PASS
+Rank: 4
+Reason: same total as Vivek Nair
+
+Enter roll number to search (0 to stop): 2
+Name: Rohan Das
+Total: 220
+Percentage: 73.33
+CGPA: 7.33
+Grade: F
+Result: FAIL
+Reason: less than 40 in Physics
+
+Enter roll number to search (0 to stop): 12
+Student not found
+
+Enter roll number to search (0 to stop): 0

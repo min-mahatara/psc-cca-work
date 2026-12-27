@@ -1,16 +1,19 @@
-STUDENT GRADING AND RANKING SYSTEM
+Enter number of students: Wrong input, enter 1 to 50: Wrong input, enter 1 to 50: Wrong input, enter 1 to 50: 
+Enter roll number: Wrong input, enter 1 to 999: Wrong input, enter 1 to 999: Enter name (example: Min Mahatara): Enter physics marks: Wrong input, enter 0 to 100: Wrong input, enter 0 to 100: Wrong input, enter 0 to 100: Wrong input, enter 0 to 100: Enter maths marks: Wrong input, enter 0 to 100: Enter C programming marks: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Rank  Roll  Name                       Phy  Maths    C  Total     Per  CGPA  Grade
+1     5     First One                   60     70   80    210   70.00  7.00      B
+2     6     Second One                  40     40   40    120   40.00  4.00      C
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice:   Enter a whole number from 0 to 5:   Enter a whole number from 0 to 5: Roll number:   Enter a whole number from 1 to 999: Name:   Start with a letter, at most 24 characters:   Start with a letter, at most 24 characters: Maths CIE (0-50):   Enter a whole number from 0 to 50:   Enter a whole number from 0 to 50:   Enter a whole number from 0 to 50: Maths SEE (0-50): Physics CIE (0-50): Physics SEE (0-50): C Prog CIE (0-50): C Prog SEE (0-50): Student added.
+Data saved in students.txt
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: Roll number: This roll number is already there.
+Enter roll number to search (0 to stop): Wrong input, enter 0 to 999: Name: Second One
+Total: 120
+Percentage: 40.00
+CGPA: 4.00
+Grade: C
+Result: PASS
+Rank: 2
+Reason: 90 marks behind First One
 
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: 
-Roll  Name                     Maths    Physics  C Prog   Total  Percent  SGPA  Result
-9     Asha Menon                48 P     40 P     40 P      128   42.67%   4.00  PASS
-1 student(s)
-
-1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
-Choice: Thank you.
+Enter roll number to search (0 to stop): 

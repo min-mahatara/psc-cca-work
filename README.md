@@ -1,21 +1,7 @@
 # Student Grading and Ranking System in C
 
-One C program for the Programming in C continuous assessment (CCA).
-
-It reads CIE and SEE marks, gives grades and SGPA, and makes a rank list that
-**prints the reason for every rank**. The class can be saved to a file and loaded again.
-
-```
-Rank Roll  Name                      SGPA  Total  Reason
-  1  2     Nila Rao                 10.00   280   top of the class
-  2  3     Tara Bose                 8.64   252   lower SGPA than roll 2
-  3  1     Kabir Sen                 8.64   245   same SGPA as roll 3, total lower by 7
-  4  4     Meher Gill                7.36   198   lower SGPA than roll 1
-  4  6     Vivek Nair                7.36   198   equal to roll 4, rank shared
-  -  5     Rohan Das                 6.00   231   not ranked: Maths SEE below 18
-```
-
-All students are made up.
+One C program for the Programming in C continuous assessment (CCA). It reads the marks
+of a class, gives grades, makes a rank list, saves it in a file and answers searches.
 
 ## Run it
 
@@ -24,48 +10,62 @@ gcc -Wall student_grading.c -o grading
 ./grading
 ```
 
-On Windows, run `grading`. Keep `students.txt` in the same folder.
-Choose `5` to load the sample class, then `3` for the rank list.
+On Windows, type `.\grading` for the second line. Enter the number of students and
+their marks. The program prints the rank list, saves it in `students.txt` in the same
+folder, and then answers searches by roll number until you enter 0.
+
+```
+Rank  Roll  Name                       Phy  Maths    C  Total     Per  CGPA  Grade
+1     4     Nila Rao                    92     95   98    285   95.00  9.50      A
+2     5     Meher Gill                  72     68   70    210   70.00  7.00      B
+2     6     Vivek Nair                  70     65   75    210   70.00  7.00      B
+-     2     Rohan Das                   35     90   95    220   73.33  7.33      F
+```
+
+Searching for roll 5 ends with `Reason: 75 marks behind Nila Rao`. All students are made up.
 
 ## Where each topic is
 
-The code has `// MODULE` comments.
-
 | Module | In `student_grading.c` |
 |---|---|
-| 1 Basics | constants, variables, formatted output |
-| 2 Decisions and loops | menu loop, `switch`, grade ladder |
-| 3 Functions | `readNumber`, `gradePoint`, `printReason`, `isValid` and others |
-| 4 Arrays and strings | subject and grade tables, `readName` |
-| 5 Structures and pointers | `Student`, `calculate`, `swap` |
-| Extra | file handling: `saveFile`, `loadFile` |
+| 1 Basics | variables, arithmetic, `printf` with widths |
+| 2 Decisions and loops | grade rules, input check with `while`, search with `do while` |
+| 3 Functions | `readNumber`, `calculate`, `sortStudents`, `printList` |
+| 4 Arrays and strings | array of 50 students, names with spaces |
+| 5 Structures and pointers | `struct student`, `calculate(struct student *p)` |
+| Extra | file handling: `fopen`, `fprintf`, `fclose` |
 
-`stages/` has the four small programs that lead to the final one, one for each of
-modules 1 to 4. `earlier_versions/` keeps the first, longer version (V1 to V5, five files).
+## Folders
+
+- `stages/`: four small programs that lead to the final one, for modules 1 to 4.
+- `sample_output/`: real runs of the program and the stages.
+- `tests/`: `sh tests/run_tests.sh` runs 18 inputs and compares the output with the
+  recorded results. On Windows, use Git Bash.
+- `earlier_versions/`: older programs. `menu_version/` is a longer menu program with CIE,
+  SEE and SGPA. The rest is the first version in five files.
 
 ## Rules
 
-- Pass a subject: CIE at least 20 of 50, SEE at least 18 of 50, total at least 40.
-- Grades: O 90+, A+ 80+, A 70+, B+ 60+, B 55+, C 50+, P 40+, otherwise F.
-- SGPA = sum of (credit x grade point) / sum of credits.
-- Rank: SGPA, then total marks. Equal on both means a shared rank.
-- Input: marks 0 to 50, roll numbers 1 to 999 with no repeats. Wrong typed input is asked
-  again. A wrong line in `students.txt` is skipped, and the program says how many it skipped.
+- **Pass:** at least 40 out of 100 in every subject.
+- **Percentage:** total / 3. **CGPA:** percentage / 10.
+- **Grade:** A from 80, B from 60, otherwise C. F if any subject is below 40.
+  This is the program's own simple scale, not BMSIT's official grades.
+- **Rank:** passed students first, then the highest total. The same total shares a rank.
+- **Wrong input:** letters and numbers out of range are asked again.
 
-Where the rules come from:
+## Known limits
 
-- **Pass marks:** the BMSITM notification on the
+- The same roll number can be entered twice.
+- A decimal such as 45.5 is read as 45.
+- Each subject has one mark out of 100, so CIE and SEE are not checked separately.
+- A name longer than 24 characters is cut.
+- `students.txt` is written again in every run. The program does not read it back.
+
+## Sources
+
+- **Pass mark of 40:** the total that BMSITM needs in a subject, from its notification on the
   [CIE and SEE pattern](https://bmsit.ac.in/pdf/autonomous/2025-batch/2025%20Batch%20CIE%20and%20SEE%20pattern%20for%20UG%20Students.pdf)
   (24-10-2025, for the 2025 batch onwards).
-- **Credits 4, 4 and 3:** the BMSITM
-  [First Year Scheme 2026-27](https://bmsit.ac.in/autonomous.php).
-- **Grade letters and SGPA formula:** the
-  [VTU B.E./B.Tech Regulations 2025](https://vtu.ac.in/wp-content/uploads/2026/05/B.E.B.Tech2025.pdf),
-  because the [BMSITM Examination Section](https://bmsit.ac.in/examinationsection.php)
-  says it follows VTU regulations. The 2021 BMSITM regulations used other letters.
-- **Rank order:** our own rule.
-
-## Tests
-
-`sh tests/run_tests.sh` compiles the program and the stages, runs 25 inputs and
-compares the output with the recorded results. On Windows, use Git Bash.
+- **CGPA:** BMSITM gives percentage = CGPA x 10
+  ([Examination Section](https://bmsit.ac.in/examinationsection.php)). The program uses the
+  reverse, so its CGPA is an estimate.

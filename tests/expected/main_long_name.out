@@ -1,0 +1,27 @@
+Enter number of students: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Enter roll number: Enter name (example: Min Mahatara): Enter physics marks: Enter maths marks: Enter C programming marks: 
+Rank  Roll  Name                       Phy  Maths    C  Total     Per  CGPA  Grade
+1     2     Ann                        100    100  100    300  100.00 10.00      A
+2     1     Abcdefghijklmnopqrstuvwx    50     60   70    180   60.00  6.00      B
+
+Data saved in students.txt
+
+Enter roll number to search (0 to stop): Name: Abcdefghijklmnopqrstuvwx
+Total: 180
+Percentage: 60.00
+CGPA: 6.00
+Grade: B
+Result: PASS
+Rank: 2
+Reason: 120 marks behind Ann
+
+Enter roll number to search (0 to stop): Name: Ann
+Total: 300
+Percentage: 100.00
+CGPA: 10.00
+Grade: A
+Result: PASS
+Rank: 1
+
+Enter roll number to search (0 to stop): 

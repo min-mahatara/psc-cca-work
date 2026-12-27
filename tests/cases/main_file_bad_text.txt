@@ -1,9 +1,0 @@
-1 ab 42 40 42 40 42 Letters
-2 40 42 40 Missing Marks
-3 45.5 42 40 42 40 42 Decimal
-4 4294967331 42 40 42 40 42 Huge
-hello
-6 40 42 40 42 40 4O Letter O
-7 40 42 40 42 40 42x Joined
-
-5 40 42 38 40 42 43 After Bad
