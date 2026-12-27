@@ -1,0 +1,23 @@
+=== Student Grading and Ranking System (V4) ===
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: Roll number: No student with roll number A01.
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: The class is empty.
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 
+----- Rank list -----
+Nobody to rank yet.
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: The class is empty.
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: Program closed.

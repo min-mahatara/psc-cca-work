@@ -1,0 +1,137 @@
+=== Student Grading and Ranking System (V4) ===
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 1
+Roll number: A01
+Name: Nila Rao
+Maths
+  CIE (0-50): 46
+  SEE (0-50): 47
+Physics
+  CIE (0-50): 44
+  SEE (0-50): 46
+C Prog
+  CIE (0-50): 48
+  SEE (0-50): 49
+
+A01  Nila Rao
+  Course    CIE  SEE  Total  Grade
+  Maths      46   47     93  O 
+  Physics    44   46     90  O 
+  C Prog     48   49     97  O 
+  Total 280/300, 93.33%, SGPA 10.00, PASS
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 1
+Roll number: a02
+Name: Meher Gill
+Maths
+  CIE (0-50): 30
+  SEE (0-50): 35
+Physics
+  CIE (0-50): 33
+  SEE (0-50): 38
+C Prog
+  CIE (0-50): 30
+  SEE (0-50): 32
+
+A02  Meher Gill
+  Course    CIE  SEE  Total  Grade
+  Maths      30   35     65  B+
+  Physics    33   38     71  A 
+  C Prog     30   32     62  B+
+  Total 198/300, 66.00%, SGPA 7.36, PASS
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 1
+Roll number: A03
+Name: Ivan Pillai
+Maths
+  CIE (0-50): 35
+  SEE (0-50): 30
+Physics
+  CIE (0-50): 33
+  SEE (0-50): 38
+C Prog
+  CIE (0-50): 30
+  SEE (0-50): 32
+
+A03  Ivan Pillai
+  Course    CIE  SEE  Total  Grade
+  Maths      35   30     65  B+
+  Physics    33   38     71  A 
+  C Prog     30   32     62  B+
+  Total 198/300, 66.00%, SGPA 7.36, PASS
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 1
+Roll number: A04
+Name: Zoya Khan
+Maths
+  CIE (0-50): 25
+  SEE (0-50): 27
+Physics
+  CIE (0-50): 20
+  SEE (0-50): 18
+C Prog
+  CIE (0-50): 30
+  SEE (0-50): 31
+
+A04  Zoya Khan
+  Course    CIE  SEE  Total  Grade
+  Maths      25   27     52  C 
+  Physics    20   18     38  F   total 38 is below 40
+  C Prog     30   31     61  B+
+  Total 151/300, 50.33%, SGPA 3.73, FAIL
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 3
+
+Roll            Name                      Maths   Physics C Prog  Total  SGPA Result
+A01             Nila Rao                   93 O    90 O    97 O     280 10.00 PASS
+A02             Meher Gill                 65 B+   71 A    62 B+    198  7.36 PASS
+A03             Ivan Pillai                65 B+   71 A    62 B+    198  7.36 PASS
+A04             Zoya Khan                  52 C    38 F    61 B+    151  3.73 FAIL
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 4
+
+----- Rank list -----
+ 1  A01             Nila Rao                  10.00  280  highest SGPA
+ 2  A02             Meher Gill                 7.36  198  lower SGPA than A01
+ 3  A03             Ivan Pillai                7.36  198  same SGPA and total as A02, SEE lower by 5
+
+Not ranked (a course is not passed):
+    A04             Zoya Khan                 Physics: total 38 is below 40
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 5
+
+Students 4, passed 3, pass percentage 75.00%
+  Maths    average  68.75, highest  93
+  Physics  average  67.50, highest  90
+  C Prog   average  70.50, highest  97
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 2
+Roll number: a04
+
+A04  Zoya Khan
+  Course    CIE  SEE  Total  Grade
+  Maths      25   27     52  C 
+  Physics    20   18     38  F   total 38 is below 40
+  C Prog     30   31     61  B+
+  Total 151/300, 50.33%, SGPA 3.73, FAIL
+
+1 Add student   2 Find student   3 Result sheet
+4 Rank list     5 Statistics     0 Exit
+Choice: 0
+Program closed.
