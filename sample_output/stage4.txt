@@ -1,0 +1,55 @@
+How many students? 4
+
+Roll number: 1
+Name: Nila Rao
+Maths CIE (0-50): 46
+Maths SEE (0-50): 47
+  93 O
+Physics CIE (0-50): 44
+Physics SEE (0-50): 46
+  90 O
+C Prog CIE (0-50): 48
+C Prog SEE (0-50): 49
+  97 O
+
+Roll number: 2
+Name: Meher Gill
+Maths CIE (0-50): 30
+Maths SEE (0-50): 35
+  65 B+
+Physics CIE (0-50): 33
+Physics SEE (0-50): 38
+  71 A
+C Prog CIE (0-50): 30
+C Prog SEE (0-50): 32
+  62 B+
+
+Roll number: 3
+Name: Vivek Nair
+Maths CIE (0-50): 35
+Maths SEE (0-50): 30
+  65 B+
+Physics CIE (0-50): 38
+Physics SEE (0-50): 33
+  71 A
+C Prog CIE (0-50): 32
+C Prog SEE (0-50): 30
+  62 B+
+
+Roll number: 4
+Name: Zoya Khan
+Maths CIE (0-50): 25
+Maths SEE (0-50): 27
+  52 C
+Physics CIE (0-50): 20
+Physics SEE (0-50): 18
+  38 F
+C Prog CIE (0-50): 30
+C Prog SEE (0-50): 31
+  61 B+
+
+Roll  Name                     Total  SGPA  Rank
+1     Nila Rao                   280 10.00  1
+2     Meher Gill                 198  7.36  2
+3     Vivek Nair                 198  7.36  2
+4     Zoya Khan                  151  3.73  not ranked (failed)

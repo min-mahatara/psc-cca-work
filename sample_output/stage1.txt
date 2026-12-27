@@ -1,0 +1,11 @@
+Roll number: 7
+Maths   CIE SEE: 42 44
+Physics CIE SEE: 35 40
+C Prog  CIE SEE: 45 47
+
+Roll 7
+Maths    86
+Physics  75
+C Prog   92
+Total   253 / 300
+Percent 84.33%

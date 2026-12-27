@@ -1,73 +1,60 @@
 # Student Grading and Ranking System in C
 
-A console program for the Programming in C continuous assessment (CCA).
-One application grows through five versions, one for each module of the course.
+One C program for the Programming in C continuous assessment (CCA).
 
-It reads CIE and SEE marks, works out grades and SGPA, and ranks the class.
-**The rank list also gives the reason for every rank**: why one student is above
-another, how a tie was settled, and which rule a student missed.
+It reads CIE and SEE marks, gives grades and SGPA, and makes a rank list that
+**prints the reason for every rank**. The class can be saved to a file and loaded again.
 
 ```
- 1  S01   Nila Rao      10.00  280  highest SGPA
- 2  S03   Tara Bose      8.64  252  lower SGPA than S01
- 3  S02   Kabir Sen      8.64  245  same SGPA as S03, total lower by 7
- 4  S05   Meher Gill     7.36  198  lower SGPA than S02
- 4  S08   Vivek Nair     7.36  198  equal to S05 on every rule, rank shared
- 6  S04   Ivan Pillai    7.36  198  same SGPA and total as S08, SEE lower by 5
-
-Not ranked (a course is not passed):
-    S07   Zoya Khan     Physics: total 38 is below 40
+Rank Roll  Name                      SGPA  Total  Reason
+  1  2     Nila Rao                 10.00   280   top of the class
+  2  3     Tara Bose                 8.64   252   lower SGPA than roll 2
+  3  1     Kabir Sen                 8.64   245   same SGPA as roll 3, total lower by 7
+  4  4     Meher Gill                7.36   198   lower SGPA than roll 1
+  4  6     Vivek Nair                7.36   198   equal to roll 4, rank shared
+  -  5     Rohan Das                 6.00   231   not ranked: Maths SEE below 18
 ```
 
-(Columns narrowed here. All students are made up.)
+All students are made up.
 
-## Versions
-
-| File | Module | What it adds |
-|---|---|---|
-| `src/v1_basic.c` | 1 | One student, three courses, totals and percentage |
-| `src/v2_decisions_loops.c` | 2 | Many students, checked input, grades, pass rules, SGPA, topper |
-| `src/v3_functions.c` | 3 | The same behaviour, split into functions |
-| `src/v4_arrays_strings.c` | 4 | Class stored in arrays, names and roll numbers, menu, search, rank list, statistics |
-| `src/v5_structures_pointers.c` | 5 | Structures and pointers, marks correction, sample class |
-
-## Build and run
-
-You need only a C compiler such as GCC. There are no other dependencies.
+## Run it
 
 ```
-gcc -Wall -Wextra -std=c11 src/v5_structures_pointers.c -o v5
-./v5
+gcc -Wall student_grading.c -o grading
+./grading
 ```
 
-On Windows, run `v5` instead of `./v5`. For a quick demo choose `7` (load the
-sample class), then `4` (rank list).
+On Windows, run `grading`. Keep `students.txt` in the same folder.
+Choose `5` to load the sample class, then `3` for the rank list.
 
-## Rules used
+## Where each topic is
 
-- Each course: CIE out of 50 and SEE out of 50.
-- To pass: CIE at least 20, SEE at least 18, and total at least 40.
+The code has `// MODULE` comments.
+
+| Module | In `student_grading.c` |
+|---|---|
+| 1 Basics | constants, variables, formatted output |
+| 2 Decisions and loops | menu loop, `switch`, grade ladder |
+| 3 Functions | `readNumber`, `gradePoint`, `printReason` and others |
+| 4 Arrays and strings | subject and grade tables, `readName` |
+| 5 Structures and pointers | `Student`, `calculate`, `swap` |
+| Extra | file handling: `saveFile`, `loadFile` |
+
+`stages/` has the four small programs that lead to the final one, one for each of
+modules 1 to 4. `earlier_versions/` keeps the first, longer version (V1 to V5, five files).
+
+## Rules
+
+- Pass a subject: CIE at least 20 of 50, SEE at least 18 of 50, total at least 40.
 - Grades: O 90+, A+ 80+, A 70+, B+ 60+, B 55+, C 50+, P 40+, otherwise F.
-- SGPA = sum of (credits x grade point) / sum of credits.
-- Rank order: SGPA, then total marks, then SEE marks. Equal on all three means a shared rank.
+- SGPA = sum of (credit x grade point) / sum of credits.
+- Rank: SGPA, then total marks. Equal on both means a shared rank.
 
-The pass rules, grade bands and SGPA formula follow the
-[VTU B.E./B.Tech Regulations 2025](https://vtu.ac.in/wp-content/uploads/2026/05/B.E.B.Tech2025.pdf)
-(clauses 25OB11.1, 25OB12.0, 25OB22.0 and 25OB25.0). The rank order is this
-project's own rule, and the course credits (4, 4, 3) are sample values.
+The pass rules, grades and SGPA formula follow the
+[VTU B.E./B.Tech Regulations 2025](https://vtu.ac.in/wp-content/uploads/2026/05/B.E.B.Tech2025.pdf).
+The rank order is our own rule, and the credits (4, 4, 3) are sample values.
 
 ## Tests
 
-```
-sh tests/run_tests.sh
-```
-
-This compiles all five versions, runs the 27 inputs in `tests/cases` and compares
-the results with `tests/expected`. On Windows, use Git Bash. Full terminal sessions
-are in `sample_output`.
-
-## Limits
-
-- Data is kept in memory only, so it is lost when the program closes.
-- Three fixed courses and at most 60 students.
-- A student with low CIE gets F here; VTU's grade card uses NS for that case.
+`sh tests/run_tests.sh` compiles the program and the stages, runs 19 inputs and
+compares the output with the recorded results. On Windows, use Git Bash.

@@ -1,0 +1,32 @@
+STUDENT GRADING AND RANKING SYSTEM
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: 8 student(s) loaded from students.txt
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: 
+Roll  Name                     Maths    Physics  C Prog   Total  Percent  SGPA  Result
+1     Kabir Sen                 82 A+    78 A     85 A+     245   81.67%   8.64  PASS
+2     Nila Rao                  93 O     90 O     97 O      280   93.33%  10.00  PASS
+3     Tara Bose                 85 A+    79 A     88 A+     252   84.00%   8.64  PASS
+4     Meher Gill                65 B+    71 A     62 B+     198   66.00%   7.36  PASS
+5     Rohan Das                 60 F     81 A+    90 O      231   77.00%   6.00  FAIL
+6     Vivek Nair                65 B+    71 A     62 B+     198   66.00%   7.36  PASS
+7     Zoya Khan                 52 C     38 F     61 B+     151   50.33%   3.73  FAIL
+8     Omar Joshi                60 B+    45 F     68 B+     173   57.67%   4.45  FAIL
+8 student(s)
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: 
+Rank Roll  Name                      SGPA  Total  Reason
+  1  2     Nila Rao                 10.00   280   top of the class
+  2  3     Tara Bose                 8.64   252   lower SGPA than roll 2
+  3  1     Kabir Sen                 8.64   245   same SGPA as roll 3, total lower by 7
+  4  4     Meher Gill                7.36   198   lower SGPA than roll 1
+  4  6     Vivek Nair                7.36   198   equal to roll 4, rank shared
+  -  5     Rohan Das                 6.00   231   not ranked: Maths SEE below 18
+  -  8     Omar Joshi                4.45   173   not ranked: Physics CIE below 20
+  -  7     Zoya Khan                 3.73   151   not ranked: Physics total below 40
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: Thank you.

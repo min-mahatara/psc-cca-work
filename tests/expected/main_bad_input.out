@@ -1,0 +1,16 @@
+STUDENT GRADING AND RANKING SYSTEM
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice:   Enter a whole number from 0 to 5:   Enter a whole number from 0 to 5: Roll number:   Enter a whole number from 1 to 999: Name:   Start with a letter, at most 24 characters:   Start with a letter, at most 24 characters: Maths CIE (0-50):   Enter a whole number from 0 to 50:   Enter a whole number from 0 to 50:   Enter a whole number from 0 to 50: Maths SEE (0-50): Physics CIE (0-50): Physics SEE (0-50): C Prog CIE (0-50): C Prog SEE (0-50): Student added.
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: Roll number: This roll number is already there.
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: 
+Roll  Name                     Maths    Physics  C Prog   Total  Percent  SGPA  Result
+9     Asha Menon                48 P     40 P     40 P      128   42.67%   4.00  PASS
+1 student(s)
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: Thank you.

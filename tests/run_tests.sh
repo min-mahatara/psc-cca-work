@@ -1,29 +1,23 @@
 #!/bin/sh
-# Compiles V1 to V5, runs every file in tests/cases and compares the output
-# with tests/expected. Run it from any folder:  sh tests/run_tests.sh
+# Compiles the main program and the four stages, runs every input in tests/cases
+# and compares the output with tests/expected.   Run:  sh tests/run_tests.sh
 cd "$(dirname "$0")" || exit 1
-CC=${CC:-gcc}
-mkdir -p build
+rm -rf build
+mkdir build
 pass=0
 fail=0
-
-for source in ../src/v*.c; do
-    version=$(basename "$source" | cut -d_ -f1)
-    $CC -Wall -Wextra -std=c11 "$source" -o "build/$version" || exit 1
-done
-
-for input in cases/*.in; do
+gcc -Wall ../student_grading.c -o build/main || exit 1
+for n in 1 2 3 4; do gcc -Wall ../stages/stage${n}_*.c -o build/stage$n || exit 1; done
+cd build || exit 1
+for input in ../cases/*.in; do
     name=$(basename "$input" .in)
-    version=${name%%_*}
-    "./build/$version" < "$input" > "build/$name.out"
-    if diff --strip-trailing-cr "expected/$name.out" "build/$name.out" > /dev/null; then
-        pass=$((pass + 1))
-        echo "PASS  $name"
+    cp ../../students.txt students.txt        # every test starts with the sample file
+    "./${name%%_*}" < "$input" > "$name.out"
+    if diff --strip-trailing-cr "../expected/$name.out" "$name.out" > /dev/null; then
+        pass=$((pass + 1)); echo "PASS  $name"
     else
-        fail=$((fail + 1))
-        echo "FAIL  $name"
+        fail=$((fail + 1)); echo "FAIL  $name"
     fi
 done
-
 echo "$pass passed, $fail failed"
 [ "$fail" -eq 0 ]
