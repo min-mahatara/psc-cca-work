@@ -1,0 +1,21 @@
+=== Student Grading and Ranking System (V3) ===
+How many students (1-60)? 
+Student 1 roll number (1-999): Maths
+  CIE (0-50):   SEE (0-50):   Total 86/100  Grade A+
+Physics
+  CIE (0-50):   SEE (0-50):   Total 75/100  Grade A
+C Prog
+  CIE (0-50):   SEE (0-50):   Total 92/100  Grade O
+Roll 7: total 253/300, 84.33%, SGPA 8.91, PASS
+
+Student 2 roll number (1-999): Maths
+  CIE (0-50):   SEE (0-50):   Total 60/100  Grade F  (SEE below 18)
+Physics
+  CIE (0-50):   SEE (0-50):   Total 38/100  Grade F  (total below 40)
+C Prog
+  CIE (0-50):   CIE is below 20, so not eligible for SEE (SEE taken as 0)
+  Total 19/100  Grade F  (CIE below 20)
+Roll 8: total 117/300, 39.00%, SGPA 0.00, FAIL
+
+----- Class topper -----
+Roll 7 with total 253
