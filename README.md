@@ -50,9 +50,18 @@ modules 1 to 4. `earlier_versions/` keeps the first, longer version (V1 to V5, f
 - SGPA = sum of (credit x grade point) / sum of credits.
 - Rank: SGPA, then total marks. Equal on both means a shared rank.
 
-The pass rules, grades and SGPA formula follow the
-[VTU B.E./B.Tech Regulations 2025](https://vtu.ac.in/wp-content/uploads/2026/05/B.E.B.Tech2025.pdf).
-The rank order is our own rule, and the credits (4, 4, 3) are sample values.
+Where the rules come from:
+
+- **Pass marks:** the BMSITM notification on the
+  [CIE and SEE pattern](https://bmsit.ac.in/pdf/autonomous/2025-batch/2025%20Batch%20CIE%20and%20SEE%20pattern%20for%20UG%20Students.pdf)
+  (24-10-2025, for the 2025 batch onwards).
+- **Credits 4, 4 and 3:** the BMSITM
+  [First Year Scheme 2026-27](https://bmsit.ac.in/autonomous.php).
+- **Grade letters and SGPA formula:** the
+  [VTU B.E./B.Tech Regulations 2025](https://vtu.ac.in/wp-content/uploads/2026/05/B.E.B.Tech2025.pdf),
+  because the [BMSITM Examination Section](https://bmsit.ac.in/examinationsection.php)
+  says it follows VTU regulations. The 2021 BMSITM regulations used other letters.
+- **Rank order:** our own rule.
 
 ## Tests
 
