@@ -41,6 +41,8 @@ void printReason(int j, int cie, int see);
 void calculate(Student *s);
 int  isBetter(Student a, Student b);
 void swap(Student *a, Student *b);
+int  rollUsed(Student s[], int n, int roll);
+int  isValid(Student s);
 int  addStudent(Student s[], int n);
 void showResults(Student s[], int n);
 void showRankList(Student s[], int n);
@@ -169,10 +171,34 @@ void swap(Student *a, Student *b)
     *b = temp;
 }
 
+// Returns 1 if one of the n students already has this roll number
+int rollUsed(Student s[], int n, int roll)
+{
+    int i;
+
+    for (i = 0; i < n; i++)
+        if (s[i].roll == roll)
+            return 1;
+    return 0;
+}
+
+// Returns 1 if a student from the file is within the limits used for typing
+int isValid(Student s)
+{
+    int j;
+
+    if (s.roll < 1 || s.roll > 999 || !isalpha((unsigned char)s.name[0]))
+        return 0;
+    for (j = 0; j < SUBJECTS; j++)
+        if (s.cie[j] < 0 || s.cie[j] > 50 || s.see[j] < 0 || s.see[j] > 50)
+            return 0;
+    return 1;
+}
+
 // Adds one student at position n and returns the new number of students
 int addStudent(Student s[], int n)
 {
-    int i, j;
+    int j;
 
     if (n == MAX_STUDENTS) {                     // never go past the array
         printf("The class is full.\n");
@@ -180,11 +206,9 @@ int addStudent(Student s[], int n)
     }
     printf("Roll number: ");
     s[n].roll = readNumber(1, 999);
-    for (i = 0; i < n; i++) {                    // is this roll already used?
-        if (s[i].roll == s[n].roll) {
-            printf("This roll number is already there.\n");
-            return n;
-        }
+    if (rollUsed(s, n, s[n].roll)) {
+        printf("This roll number is already there.\n");
+        return n;
     }
     printf("Name: ");
     readName(s[n].name);
@@ -282,25 +306,36 @@ void saveFile(Student s[], int n)
     printf("%d student(s) saved in %s\n", n, FILE_NAME);
 }
 
-// Replaces the students in memory with those in the file
+// Replaces the students in memory with the correct lines of the file
 int loadFile(Student s[], int n)
 {
     FILE *fp = fopen(FILE_NAME, "r");            // "r" = read
-    int i = 0;
+    char line[200], extra;
+    int i = 0, skipped = 0;
 
     if (fp == NULL) {
         printf("%s was not found.\n", FILE_NAME);
         return n;
     }
-    // fscanf returns 8 when all 8 values are read; %24[^\n] reads the name
-    while (i < MAX_STUDENTS &&
-           fscanf(fp, "%d %d %d %d %d %d %d %24[^\n]", &s[i].roll, &s[i].cie[0],
-                  &s[i].see[0], &s[i].cie[1], &s[i].see[1], &s[i].cie[2],
-                  &s[i].see[2], s[i].name) == 8) {
-        calculate(&s[i]);
-        i++;
+    while (fgets(line, 200, fp) != NULL) {       // one line at a time
+        line[strcspn(line, "\r\n")] = '\0';
+        if (line[0] == '\0')                     // empty line: ignore it
+            continue;
+        // 8 = seven numbers, a space (%*[ ] skips it) and a name of up to 24
+        if (i < MAX_STUDENTS &&
+            sscanf(line, "%4d %4d %4d %4d %4d %4d %4d%*[ ]%24[^\n]%c", &s[i].roll,
+                   &s[i].cie[0], &s[i].see[0], &s[i].cie[1], &s[i].see[1],
+                   &s[i].cie[2], &s[i].see[2], s[i].name, &extra) == 8 &&
+            isValid(s[i]) && !rollUsed(s, i, s[i].roll)) {
+            calculate(&s[i]);
+            i++;
+        }
+        else
+            skipped++;
     }
     fclose(fp);
     printf("%d student(s) loaded from %s\n", i, FILE_NAME);
+    if (skipped > 0)
+        printf("%d line(s) skipped: wrong data, repeated roll or class full.\n", skipped);
     return i;
 }

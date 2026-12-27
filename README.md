@@ -35,7 +35,7 @@ The code has `// MODULE` comments.
 |---|---|
 | 1 Basics | constants, variables, formatted output |
 | 2 Decisions and loops | menu loop, `switch`, grade ladder |
-| 3 Functions | `readNumber`, `gradePoint`, `printReason` and others |
+| 3 Functions | `readNumber`, `gradePoint`, `printReason`, `isValid` and others |
 | 4 Arrays and strings | subject and grade tables, `readName` |
 | 5 Structures and pointers | `Student`, `calculate`, `swap` |
 | Extra | file handling: `saveFile`, `loadFile` |
@@ -49,6 +49,8 @@ modules 1 to 4. `earlier_versions/` keeps the first, longer version (V1 to V5, f
 - Grades: O 90+, A+ 80+, A 70+, B+ 60+, B 55+, C 50+, P 40+, otherwise F.
 - SGPA = sum of (credit x grade point) / sum of credits.
 - Rank: SGPA, then total marks. Equal on both means a shared rank.
+- Input: marks 0 to 50, roll numbers 1 to 999 with no repeats. Wrong typed input is asked
+  again. A wrong line in `students.txt` is skipped, and the program says how many it skipped.
 
 Where the rules come from:
 
@@ -65,5 +67,5 @@ Where the rules come from:
 
 ## Tests
 
-`sh tests/run_tests.sh` compiles the program and the stages, runs 19 inputs and
+`sh tests/run_tests.sh` compiles the program and the stages, runs 25 inputs and
 compares the output with the recorded results. On Windows, use Git Bash.

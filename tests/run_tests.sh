@@ -11,7 +11,10 @@ for n in 1 2 3 4; do gcc -Wall ../stages/stage${n}_*.c -o build/stage$n || exit 
 cd build || exit 1
 for input in ../cases/*.in; do
     name=$(basename "$input" .in)
-    cp ../../students.txt students.txt        # every test starts with the sample file
+    cp ../../students.txt students.txt        # start with the sample file,
+    if [ -f "../cases/$name.txt" ]; then      # or with the file made for this test
+        cp "../cases/$name.txt" students.txt
+    fi
     "./${name%%_*}" < "$input" > "$name.out"
     if diff --strip-trailing-cr "../expected/$name.out" "$name.out" > /dev/null; then
         pass=$((pass + 1)); echo "PASS  $name"

@@ -1,0 +1,14 @@
+STUDENT GRADING AND RANKING SYSTEM
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: 1 student(s) loaded from students.txt
+7 line(s) skipped: wrong data, repeated roll or class full.
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: 
+Roll  Name                     Maths    Physics  C Prog   Total  Percent  SGPA  Result
+5     After Bad                 82 A+    78 A     85 A+     245   81.67%   8.64  PASS
+1 student(s)
+
+1 Add  2 Results  3 Rank list  4 Save  5 Load  0 Exit
+Choice: Thank you.
