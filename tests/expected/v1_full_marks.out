@@ -1,0 +1,9 @@
+=== Student Grading and Ranking System (V1) ===
+Roll number              : Maths    CIE SEE (0-50)  : Physics  CIE SEE (0-50)  : C Prog   CIE SEE (0-50)  : 
+----- Marks card: roll number 1 -----
+Course       CIE   SEE   Total
+Maths         50    50     100
+Physics       50    50     100
+C Prog        50    50     100
+Grand total : 300 / 300
+Percentage  : 100.00%

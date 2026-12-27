@@ -62,7 +62,7 @@ project's own rule, and the course credits (4, 4, 3) are sample values.
 sh tests/run_tests.sh
 ```
 
-This compiles all five versions, runs the 26 inputs in `tests/cases` and compares
+This compiles all five versions, runs the 27 inputs in `tests/cases` and compares
 the results with `tests/expected`. On Windows, use Git Bash. Full terminal sessions
 are in `sample_output`.
 
