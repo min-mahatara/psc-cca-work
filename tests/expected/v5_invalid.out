@@ -1,0 +1,44 @@
+=== Student Grading and Ranking System (V5) ===
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 10 sample students loaded.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: The sample can be loaded only into an empty class.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Roll number S01 is already in the class.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: No student with roll number S99.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: 1 Maths   2 Physics   3 C Prog   
+Which course?   Enter a whole number from 1 to 3:   Enter a whole number from 1 to 3: Maths
+  CIE (0-50):   CIE is below 20, so not eligible for SEE (SEE taken as 0)
+
+S09  Leela Shah
+  Course    CIE  SEE  Total  Grade
+  Maths      12    0     12  F   CIE 12 is below 20
+  Physics    25   26     51  C 
+  C Prog     28   28     56  B 
+  Total 119/300, 39.67%, SGPA 3.45, FAIL
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice:   Enter a whole number from 0 to 7: Roll number: 
+S09  Leela Shah
+  Course    CIE  SEE  Total  Grade
+  Maths      12    0     12  F   CIE 12 is below 20
+  Physics    25   26     51  C 
+  C Prog     28   28     56  B 
+  Total 119/300, 39.67%, SGPA 3.45, FAIL
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Program closed.

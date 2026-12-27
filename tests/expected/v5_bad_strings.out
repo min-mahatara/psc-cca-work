@@ -1,0 +1,28 @@
+=== Student Grading and Ranking System (V5) ===
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number:   Use letters, digits and '-' only:   Use letters, digits and '-' only:   Too long, use at most 15 characters: Name:   The name must start with a letter:   The name must start with a letter:   Too long, use at most 25 characters: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+ABCDEFGHIJ12345  Abcdefghijklmnopqrstuvwxy
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   30     60  B+
+  Total 180/300, 60.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Roll number ABCDEFGHIJ12345 is already in the class.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice:   Enter a whole number from 0 to 7: 
+Roll            Name                      Maths   Physics C Prog  Total  SGPA Result
+ABCDEFGHIJ12345 Abcdefghijklmnopqrstuvwxy  60 B+   60 B+   60 B+    180  7.00 PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Program closed.

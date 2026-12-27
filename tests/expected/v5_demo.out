@@ -1,0 +1,49 @@
+=== Student Grading and Ranking System (V5) ===
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 10 sample students loaded.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+Roll            Name                      Maths   Physics C Prog  Total  SGPA Result
+S01             Nila Rao                   93 O    90 O    97 O     280 10.00 PASS
+S02             Kabir Sen                  82 A+   78 A    85 A+    245  8.64 PASS
+S03             Tara Bose                  85 A+   79 A    88 A+    252  8.64 PASS
+S04             Ivan Pillai                65 B+   71 A    62 B+    198  7.36 PASS
+S05             Meher Gill                 65 B+   71 A    62 B+    198  7.36 PASS
+S06             Rohan Das                  60 F    81 A+   90 O     231  6.00 FAIL
+S07             Zoya Khan                  52 C    38 F    61 B+    151  3.73 FAIL
+S08             Vivek Nair                 65 B+   71 A    62 B+    198  7.36 PASS
+S09             Leela Shah                 40 P    51 C    56 B     147  4.91 PASS
+S10             Omar Joshi                 60 B+   15 F    68 B+    143  4.45 FAIL
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+----- Rank list -----
+ 1  S01             Nila Rao                  10.00  280  highest SGPA
+ 2  S03             Tara Bose                  8.64  252  lower SGPA than S01
+ 3  S02             Kabir Sen                  8.64  245  same SGPA as S03, total lower by 7
+ 4  S05             Meher Gill                 7.36  198  lower SGPA than S02
+ 4  S08             Vivek Nair                 7.36  198  equal to S05 on every rule, rank shared
+ 6  S04             Ivan Pillai                7.36  198  same SGPA and total as S08, SEE lower by 5
+ 7  S09             Leela Shah                 4.91  147  lower SGPA than S04
+
+Not ranked (a course is not passed):
+    S06             Rohan Das                 Maths: SEE 15 is below 18
+    S07             Zoya Khan                 Physics: total 38 is below 40
+    S10             Omar Joshi                Physics: CIE 15 is below 20
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+Students 10, passed 7, pass percentage 70.00%
+  Maths    average  66.70, highest  93
+  Physics  average  64.50, highest  90
+  C Prog   average  73.10, highest  97
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Program closed.

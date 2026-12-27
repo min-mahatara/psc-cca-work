@@ -1,0 +1,797 @@
+=== Student Grading and Ranking System (V5) ===
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R01  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   21     51  C 
+  Total 171/300, 57.00%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R02  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   22     52  C 
+  Total 172/300, 57.33%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R03  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   23     53  C 
+  Total 173/300, 57.67%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R04  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   24     54  C 
+  Total 174/300, 58.00%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R05  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   25     55  B 
+  Total 175/300, 58.33%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R06  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   26     56  B 
+  Total 176/300, 58.67%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R07  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   27     57  B 
+  Total 177/300, 59.00%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R08  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   28     58  B 
+  Total 178/300, 59.33%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R09  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   29     59  B 
+  Total 179/300, 59.67%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R10  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   30     60  B+
+  Total 180/300, 60.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R11  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   31     61  B+
+  Total 181/300, 60.33%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R12  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   32     62  B+
+  Total 182/300, 60.67%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R13  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   33     63  B+
+  Total 183/300, 61.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R14  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   34     64  B+
+  Total 184/300, 61.33%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R15  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   35     65  B+
+  Total 185/300, 61.67%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R16  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   36     66  B+
+  Total 186/300, 62.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R17  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   37     67  B+
+  Total 187/300, 62.33%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R18  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   38     68  B+
+  Total 188/300, 62.67%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R19  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   39     69  B+
+  Total 189/300, 63.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R20  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   40     70  A 
+  Total 190/300, 63.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R21  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   41     71  A 
+  Total 191/300, 63.67%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R22  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   42     72  A 
+  Total 192/300, 64.00%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R23  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   43     73  A 
+  Total 193/300, 64.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R24  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   44     74  A 
+  Total 194/300, 64.67%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R25  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   45     75  A 
+  Total 195/300, 65.00%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R26  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   46     76  A 
+  Total 196/300, 65.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R27  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   47     77  A 
+  Total 197/300, 65.67%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R28  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   48     78  A 
+  Total 198/300, 66.00%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R29  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   49     79  A 
+  Total 199/300, 66.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R30  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   20     50  C 
+  Total 170/300, 56.67%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R31  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   21     51  C 
+  Total 171/300, 57.00%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R32  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   22     52  C 
+  Total 172/300, 57.33%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R33  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   23     53  C 
+  Total 173/300, 57.67%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R34  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   24     54  C 
+  Total 174/300, 58.00%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R35  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   25     55  B 
+  Total 175/300, 58.33%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R36  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   26     56  B 
+  Total 176/300, 58.67%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R37  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   27     57  B 
+  Total 177/300, 59.00%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R38  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   28     58  B 
+  Total 178/300, 59.33%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R39  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   29     59  B 
+  Total 179/300, 59.67%, SGPA 6.73, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R40  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   30     60  B+
+  Total 180/300, 60.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R41  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   31     61  B+
+  Total 181/300, 60.33%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R42  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   32     62  B+
+  Total 182/300, 60.67%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R43  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   33     63  B+
+  Total 183/300, 61.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R44  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   34     64  B+
+  Total 184/300, 61.33%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R45  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   35     65  B+
+  Total 185/300, 61.67%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R46  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   36     66  B+
+  Total 186/300, 62.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R47  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   37     67  B+
+  Total 187/300, 62.33%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R48  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   38     68  B+
+  Total 188/300, 62.67%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R49  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   39     69  B+
+  Total 189/300, 63.00%, SGPA 7.00, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R50  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   40     70  A 
+  Total 190/300, 63.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R51  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   41     71  A 
+  Total 191/300, 63.67%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R52  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   42     72  A 
+  Total 192/300, 64.00%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R53  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   43     73  A 
+  Total 193/300, 64.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R54  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   44     74  A 
+  Total 194/300, 64.67%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R55  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   45     75  A 
+  Total 195/300, 65.00%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R56  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   46     76  A 
+  Total 196/300, 65.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R57  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   47     77  A 
+  Total 197/300, 65.67%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R58  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   48     78  A 
+  Total 198/300, 66.00%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R59  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   49     79  A 
+  Total 199/300, 66.33%, SGPA 7.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+R60  Student
+  Course    CIE  SEE  Total  Grade
+  Maths      30   30     60  B+
+  Physics    30   30     60  B+
+  C Prog     30   20     50  C 
+  Total 170/300, 56.67%, SGPA 6.45, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: The class is full (60 students).
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+Students 60, passed 60, pass percentage 100.00%
+  Maths    average  60.00, highest  60
+  Physics  average  60.00, highest  60
+  C Prog   average  64.50, highest  79
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Program closed.

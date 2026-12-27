@@ -1,0 +1,104 @@
+=== Student Grading and Ranking System (V5) ===
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 10 sample students loaded.
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+----- Rank list -----
+ 1  S01             Nila Rao                  10.00  280  highest SGPA
+ 2  S03             Tara Bose                  8.64  252  lower SGPA than S01
+ 3  S02             Kabir Sen                  8.64  245  same SGPA as S03, total lower by 7
+ 4  S05             Meher Gill                 7.36  198  lower SGPA than S02
+ 4  S08             Vivek Nair                 7.36  198  equal to S05 on every rule, rank shared
+ 6  S04             Ivan Pillai                7.36  198  same SGPA and total as S08, SEE lower by 5
+ 7  S09             Leela Shah                 4.91  147  lower SGPA than S04
+
+Not ranked (a course is not passed):
+    S06             Rohan Das                 Maths: SEE 15 is below 18
+    S07             Zoya Khan                 Physics: total 38 is below 40
+    S10             Omar Joshi                Physics: CIE 15 is below 20
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: 
+S06  Rohan Das
+  Course    CIE  SEE  Total  Grade
+  Maths      45   15     60  F   SEE 15 is below 18
+  Physics    40   41     81  A+
+  C Prog     44   46     90  O 
+  Total 231/300, 77.00%, SGPA 6.00, FAIL
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: 1 Maths   2 Physics   3 C Prog   
+Which course? Maths
+  CIE (0-50):   SEE (0-50): 
+S06  Rohan Das
+  Course    CIE  SEE  Total  Grade
+  Maths      45   40     85  A+
+  Physics    40   41     81  A+
+  C Prog     44   46     90  O 
+  Total 256/300, 85.33%, SGPA 9.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+----- Rank list -----
+ 1  S01             Nila Rao                  10.00  280  highest SGPA
+ 2  S06             Rohan Das                  9.27  256  lower SGPA than S01
+ 3  S03             Tara Bose                  8.64  252  lower SGPA than S06
+ 4  S02             Kabir Sen                  8.64  245  same SGPA as S03, total lower by 7
+ 5  S05             Meher Gill                 7.36  198  lower SGPA than S02
+ 5  S08             Vivek Nair                 7.36  198  equal to S05 on every rule, rank shared
+ 7  S04             Ivan Pillai                7.36  198  same SGPA and total as S08, SEE lower by 5
+ 8  S09             Leela Shah                 4.91  147  lower SGPA than S04
+
+Not ranked (a course is not passed):
+    S07             Zoya Khan                 Physics: total 38 is below 40
+    S10             Omar Joshi                Physics: CIE 15 is below 20
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Roll number: Name: Maths
+  CIE (0-50):   SEE (0-50): Physics
+  CIE (0-50):   SEE (0-50): C Prog
+  CIE (0-50):   SEE (0-50): 
+S11  Asha Menon
+  Course    CIE  SEE  Total  Grade
+  Maths      44   45     89  A+
+  Physics    41   39     80  A+
+  C Prog     48   47     95  O 
+  Total 264/300, 88.00%, SGPA 9.27, PASS
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+----- Rank list -----
+ 1  S01             Nila Rao                  10.00  280  highest SGPA
+ 2  S11             Asha Menon                 9.27  264  lower SGPA than S01
+ 3  S06             Rohan Das                  9.27  256  same SGPA as S11, total lower by 8
+ 4  S03             Tara Bose                  8.64  252  lower SGPA than S06
+ 5  S02             Kabir Sen                  8.64  245  same SGPA as S03, total lower by 7
+ 6  S05             Meher Gill                 7.36  198  lower SGPA than S02
+ 6  S08             Vivek Nair                 7.36  198  equal to S05 on every rule, rank shared
+ 8  S04             Ivan Pillai                7.36  198  same SGPA and total as S08, SEE lower by 5
+ 9  S09             Leela Shah                 4.91  147  lower SGPA than S04
+
+Not ranked (a course is not passed):
+    S07             Zoya Khan                 Physics: total 38 is below 40
+    S10             Omar Joshi                Physics: CIE 15 is below 20
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: 
+Students 11, passed 9, pass percentage 81.82%
+  Maths    average  71.00, highest  93
+  Physics  average  65.91, highest  90
+  C Prog   average  75.09, highest  97
+
+1 Add student   2 Find student   3 Result sheet   4 Rank list
+5 Statistics    6 Correct marks  7 Load sample    0 Exit
+Choice: Program closed.
